@@ -1,0 +1,45 @@
+.celebration {
+  --burst-time: 1.04s;
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.confetti-piece {
+  position: absolute;
+  left: var(--ox);
+  top: var(--oy);
+  width: var(--size);
+  height: calc(var(--size) * .65);
+  opacity: 0;
+  animation: confetti-burst var(--burst-time) ease-out var(--delay) both;
+}
+
+.confetti-float {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 1px;
+  background: var(--color);
+  animation: confetti-drift var(--float-time) ease-in-out calc(var(--burst-time) + var(--delay)) infinite;
+}
+
+.motion-paused .confetti-float,
+.motion-card:not(.motion-visible) .confetti-float {
+  animation-play-state: paused;
+}
+
+@keyframes confetti-burst {
+  0% { opacity: 0; transform: scale(.15); }
+  12% { opacity: 1; }
+  75% { opacity: 1; }
+  100% { opacity: var(--rest); transform: translate(var(--x), var(--y)) rotate(var(--turn)); }
+}
+
+@keyframes confetti-drift {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  35% { transform: translate(var(--drift), calc(-1 * var(--bob))) rotate(14deg); }
+  70% { transform: translate(calc(-.5 * var(--drift)), calc(-.45 * var(--bob))) rotate(-8deg); }
+}

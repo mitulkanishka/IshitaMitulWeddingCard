@@ -1,0 +1,100 @@
+{
+  "names": "Ishita & Mitul Kanishka",
+  "titlePageNames": [
+    "Ishita",
+    "Mitul"
+  ],
+  "date": "2027-02-07",
+  "dateLabel": "7th February 2027",
+  "opening": "./assets/opening-im.mp4",
+  "music": "./assets/background.mp3",
+  "artworkMode": true,
+  "hero": "./assets/recreated/01-invitation-garden.webp",
+  "heroBackground": "",
+  "invitation": "Request the honour of your presence to grace\nthe Wedding Ceremony of their daughter",
+  "heroTypography": {
+    "invocation": "॥ श्री गणेशाय नमः ॥",
+    "verse": "॥ वक्रतुण्ड महाकाय सूर्यकोटि समप्रभः\nनिर्विघ्नं कुरु मे देवः सर्वकार्येषु सर्वदा: ॥",
+    "groomFamily": "GS/O Smt. Surajmukhi Devi & Shri Jugeshwar Singh\nS/O Smt. Rani Singh & Shri. Dinesh Kumar",
+    "brideFamily": "GD/O Smt. Chandravati Devi & Shri Raghunandan Mehta"
+  },
+  "events": [
+    {
+      "title": "Shagun Ki Mehendi",
+      "date": "Friday, 5th February 2027",
+      "time": "03:00 PM onwards",
+      "venue": "BSF Campus, Raiganj, WB",
+      "layout": "mehendi",
+      "image": "./assets/recreated/02-shagun-ki-mehendi-raised-arch.webp",
+      "background": ""
+    },
+    {
+      "title": "Haldi",
+      "displayTitle": "Haldi",
+      "date": "Saturday, 6th February 2027",
+      "time": "10:30 AM onwards",
+      "venue": "BSF Campus, Raiganj, WB",
+      "layout": "haldi",
+      "image": "./assets/recreated/03-haldi.webp",
+      "background": ""
+    },
+    {
+      "title": "Sangeet Night",
+      "date": "Saturday, 6th February 2027",
+      "time": "06:30 PM onwards",
+      "venue": "BSF Campus, Raiganj, WB",
+      "layout": "sangeet",
+      "image": "./assets/recreated/04-sangeet-night.webp",
+      "background": ""
+    },
+    {
+      "title": "Together Forever",
+      "subtitle": "शुभ विवाह",
+      "date": "Sunday, 7th February 2027",
+      "time": "07:00 PM onwards",
+      "venue": "BSF Campus, Raiganj, WB",
+      "layout": "wedding",
+      "image": "./assets/recreated/05-shubh-vivah.webp",
+      "background": ""
+    },
+    {
+      "title": "Reception",
+      "date": "Saturday, 13th February 2027",
+      "time": "07:00 PM onwards",
+      "venue": "Chanakya BNR, Ranchi",
+      "layout": "reception",
+      "image": "./assets/recreated/06-reception.webp",
+      "background": ""
+    }
+  ],
+  "presenceTitle": "",
+  "presenceMessage": "",
+  "hosts": "Kumari Vandana & Prabhakar Mehta",
+  "family": "",
+  "blessings": "",
+  "regards": "",
+  "venue": "",
+  "address": "",
+  "rsvpTitle": "Will you celebrate with us?",
+  "rsvpMessage": "We would love to have you by our side. Kindly share your response below.",
+  "accent": "#813947",
+  "paper": "#fff8eb",
+  "venues": [
+    {
+      "name": "BSF Campus, Raiganj, WB",
+      "label": "Wedding celebrations",
+      "address": "",
+      "mapUrl": "https://maps.app.goo.gl/3Vf4pakySfAmXDoV7?g_st=iw",
+      "mapQuery": "SECTOR HQ BSF, Karnajora Rd, Raiganj, West Bengal 733130"
+    },
+    {
+      "name": "Chanakya BNR, Ranchi",
+      "label": "Reception",
+      "address": "",
+      "mapUrl": "https://maps.app.goo.gl/5TWCpzbVjLrFdKoh7?g_st=iw",
+      "mapQuery": "Chanakya BNR, Ranchi, Jharkhand 834001"
+    }
+  ],
+  "signoffNames": "Ishita and Mitul",
+  "rsvpWebAppUrl": "https://script.google.com/macros/s/AKfycby0tQbPzPQM6FQ1ZY3emT3xWNVuByA-GgxGkgaObPbsHkFeufwD9UeRvOnbzBXfoie18Q/exec"
+}

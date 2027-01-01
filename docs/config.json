@@ -59,9 +59,9 @@
     },
     {
       "title": "Reception",
-      "date": "Saturday, 13th February 2027",
+      "date": "Tuesday, 09th February 2027",
       "time": "07:00 PM onwards",
-      "venue": "Chanakya BNR, Ranchi",
+      "venue": "BSF Campus, Raiganj, WB",
       "layout": "reception",
       "image": "./assets/recreated/06-reception.webp",
       "background": ""
@@ -86,13 +86,6 @@
       "address": "",
       "mapUrl": "https://maps.app.goo.gl/3Vf4pakySfAmXDoV7?g_st=iw",
       "mapQuery": "SECTOR HQ BSF, Karnajora Rd, Raiganj, West Bengal 733130"
-    },
-    {
-      "name": "Chanakya BNR, Ranchi",
-      "label": "Reception",
-      "address": "",
-      "mapUrl": "https://maps.app.goo.gl/5TWCpzbVjLrFdKoh7?g_st=iw",
-      "mapQuery": "Chanakya BNR, Ranchi, Jharkhand 834001"
     }
   ],
   "signoffNames": "Ishita and Mitul",

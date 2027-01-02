@@ -216,7 +216,7 @@ function render() {
   document.documentElement.style.setProperty("--paper", config.paper);
   document.body.style.setProperty("--accent", config.accent);
   document.body.style.setProperty("--paper", config.paper);
-  document.title = config.names + " · Local invitation";
+  document.title = config.names + " · Wedding Invitation";
   $("#audio").src = config.music;
   if ($("#opening-video").getAttribute("src") !== config.opening) $("#opening-video").src = config.opening;
   $("#invitation").innerHTML =
